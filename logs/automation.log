@@ -1,0 +1,798 @@
+2026-01-31 00:30:03 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:30:04 INFO  APIStepDefinitions:32 - Sending GET request to: /posts
+2026-01-31 00:30:05 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:30:05 INFO  APIStepDefinitions:35 - Response time: 936ms
+2026-01-31 00:30:05 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:30:05 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:30:05 INFO  APIStepDefinitions:84 - Verifying response contains list of posts
+2026-01-31 00:30:05 INFO  APIStepDefinitions:87 - Posts found: 100
+2026-01-31 00:30:05 INFO  APIStepDefinitions:90 - ✓ Response contains 100 posts
+2026-01-31 00:30:05 INFO  APIStepDefinitions:96 - Response time: 936ms, Max allowed: 3000ms
+2026-01-31 00:30:05 INFO  APIStepDefinitions:100 - ✓ Response time is acceptable
+2026-01-31 00:30:05 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:30:05 INFO  APIStepDefinitions:32 - Sending GET request to: /posts/1
+2026-01-31 00:30:05 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:30:05 INFO  APIStepDefinitions:35 - Response time: 300ms
+2026-01-31 00:30:05 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:30:05 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:30:05 INFO  APIStepDefinitions:115 - Verifying field: id = 1
+2026-01-31 00:30:06 INFO  APIStepDefinitions:121 - ✓ Field verified: id = 1
+2026-01-31 00:30:06 INFO  APIStepDefinitions:105 - Verifying field exists: userId
+2026-01-31 00:30:06 INFO  APIStepDefinitions:110 - ✓ Field 'userId' exists with value: 1
+2026-01-31 00:30:06 INFO  APIStepDefinitions:105 - Verifying field exists: title
+2026-01-31 00:30:06 INFO  APIStepDefinitions:110 - ✓ Field 'title' exists with value: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:30:06 INFO  APIStepDefinitions:105 - Verifying field exists: body
+2026-01-31 00:30:06 INFO  APIStepDefinitions:110 - ✓ Field 'body' exists with value: quia et suscipit
+suscipit recusandae consequuntur expedita et cum
+reprehenderit molestiae ut ut quas totam
+nostrum rerum est autem sunt rem eveniet architecto
+2026-01-31 00:30:06 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:30:06 INFO  APIStepDefinitions:137 - Creating post data with title: Test Post
+2026-01-31 00:30:06 INFO  APIStepDefinitions:144 - Request body created: {"title":"Test Post","body":"Test Body","userId":1}
+2026-01-31 00:30:06 INFO  APIStepDefinitions:40 - Sending POST request to: /posts
+2026-01-31 00:30:07 INFO  APIStepDefinitions:48 - Response received. Status code: 201
+2026-01-31 00:30:07 INFO  APIStepDefinitions:49 - Response: {
+  "title": "Test Post",
+  "body": "Test Body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:30:07 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 201, Actual: 201
+2026-01-31 00:30:07 INFO  APIStepDefinitions:79 - ✓ Status code verified: 201
+2026-01-31 00:30:07 INFO  APIStepDefinitions:126 - Verifying field: title = Test Post
+2026-01-31 00:30:07 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Test Post
+2026-01-31 00:30:07 INFO  APIStepDefinitions:105 - Verifying field exists: id
+2026-01-31 00:30:07 INFO  APIStepDefinitions:110 - ✓ Field 'id' exists with value: 101
+2026-01-31 00:30:07 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:30:07 INFO  APIStepDefinitions:149 - Creating updated post data with title: Updated Title
+2026-01-31 00:30:07 INFO  APIStepDefinitions:157 - Request body created: {"id":1,"title":"Updated Title","body":"Updated body content","userId":1}
+2026-01-31 00:30:07 INFO  APIStepDefinitions:54 - Sending PUT request to: /posts/1
+2026-01-31 00:30:07 INFO  APIStepDefinitions:62 - Response received. Status code: 200
+2026-01-31 00:30:07 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:30:07 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:30:07 INFO  APIStepDefinitions:126 - Verifying field: title = Updated Title
+2026-01-31 00:30:07 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Updated Title
+2026-01-31 00:30:07 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:30:07 INFO  APIStepDefinitions:67 - Sending DELETE request to: /posts/1
+2026-01-31 00:30:08 INFO  APIStepDefinitions:69 - Response received. Status code: 200
+2026-01-31 00:30:08 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:30:08 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:30:08 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:30:15 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:30:15 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:30:15 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:30:15 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:30:15 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:30:15 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:30:16 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:30:18 INFO  LoginStepDefinitions:84 - Step: Verifying redirect to success page
+2026-01-31 00:30:18 INFO  LoginStepDefinitions:87 - Current URL: https://practicetestautomation.com/logged-in-successfully/
+2026-01-31 00:30:18 INFO  LoginStepDefinitions:91 - ✓ User successfully redirected to success page
+2026-01-31 00:30:18 INFO  LoginStepDefinitions:98 - Step: Verifying success message
+2026-01-31 00:30:18 ERROR LoginStepDefinitions:109 - Success message not found
+2026-01-31 00:30:18 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:30:21 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:30:21 INFO  LoginStepDefinitions:43 - Step: Entering username: invaliduser
+2026-01-31 00:30:21 INFO  LoginStepDefinitions:50 - Username entered: invaliduser
+2026-01-31 00:30:21 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:30:21 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:30:21 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:30:22 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:30:24 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:30:24 INFO  LoginStepDefinitions:124 - Error message: Your username is invalid!
+2026-01-31 00:30:24 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:30:24 INFO  LoginStepDefinitions:138 - Step: Verifying user remains on login page
+2026-01-31 00:30:24 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:30:27 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:30:27 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:30:27 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:30:27 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:30:27 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:30:27 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:30:27 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:30:29 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:30:29 INFO  LoginStepDefinitions:124 - Error message: Your password is invalid!
+2026-01-31 00:30:29 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:30:29 INFO  LoginStepDefinitions:138 - Step: Verifying user remains on login page
+2026-01-31 00:30:29 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:30:32 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:30:32 INFO  LoginStepDefinitions:43 - Step: Entering username: 
+2026-01-31 00:30:32 INFO  LoginStepDefinitions:52 - Username left empty
+2026-01-31 00:30:32 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:30:32 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:30:32 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:30:32 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:30:34 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:30:34 INFO  LoginStepDefinitions:124 - Error message: Your username is invalid!
+2026-01-31 00:30:34 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:30:35 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:30:38 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:30:38 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:30:38 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:30:38 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:30:38 INFO  LoginStepDefinitions:67 - Password left empty
+2026-01-31 00:30:38 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:30:38 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:30:40 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:30:40 INFO  LoginStepDefinitions:124 - Error message: Your password is invalid!
+2026-01-31 00:30:40 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:39:05 INFO  APITests:24 - Base URI set to: https://jsonplaceholder.typicode.com
+2026-01-31 00:39:05 INFO  APITests:25 - ========== API Testing Started ==========
+2026-01-31 00:39:05 INFO  APITests:32 - Test: Get all posts
+2026-01-31 00:39:07 INFO  APITests:44 - Status Code: 200
+2026-01-31 00:39:07 INFO  APITests:45 - Response Time: 804ms
+2026-01-31 00:39:07 INFO  APITests:46 - Total Posts: 100
+2026-01-31 00:39:07 INFO  APITests:49 - ✓ Test Passed: Get all posts
+2026-01-31 00:39:07 INFO  APITests:54 - Test: Get post by ID
+2026-01-31 00:39:07 INFO  APITests:70 - Post ID: 1
+2026-01-31 00:39:07 INFO  APITests:71 - User ID: 1
+2026-01-31 00:39:07 INFO  APITests:72 - Title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:39:07 INFO  APITests:75 - ✓ Test Passed: Get post by ID
+2026-01-31 00:39:07 INFO  APITests:80 - Test: Get posts by user ID
+2026-01-31 00:39:08 INFO  APITests:94 - Posts found for user 1: 10
+2026-01-31 00:39:08 INFO  APITests:97 - ✓ Test Passed: Get posts by user ID
+2026-01-31 00:39:08 INFO  APITests:104 - Test: Create new post
+2026-01-31 00:39:08 INFO  APITests:125 - New post created with ID: 101
+2026-01-31 00:39:08 INFO  APITests:126 - Response: {
+  "title": "Test Post Title",
+  "body": "This is a test post body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:39:08 INFO  APITests:129 - ✓ Test Passed: Create new post
+2026-01-31 00:39:08 INFO  APITests:136 - Test: Update existing post
+2026-01-31 00:39:09 INFO  APITests:158 - Post updated: Updated Post Title
+2026-01-31 00:39:09 INFO  APITests:161 - ✓ Test Passed: Update existing post
+2026-01-31 00:39:09 INFO  APITests:168 - Test: Partially update post
+2026-01-31 00:39:09 INFO  APITests:186 - Post patched: Patched Title Only
+2026-01-31 00:39:09 INFO  APITests:189 - ✓ Test Passed: Partially update post
+2026-01-31 00:39:09 INFO  APITests:196 - Test: Delete post
+2026-01-31 00:39:10 INFO  APITests:208 - Post deleted with ID: 1
+2026-01-31 00:39:10 INFO  APITests:209 - Response: {}
+2026-01-31 00:39:10 INFO  APITests:212 - ✓ Test Passed: Delete post
+2026-01-31 00:39:10 INFO  APITests:219 - Test: Validate response headers
+2026-01-31 00:39:10 INFO  APITests:229 - Content-Type: application/json; charset=utf-8
+2026-01-31 00:39:10 INFO  APITests:232 - ✓ Test Passed: Validate response headers
+2026-01-31 00:39:10 INFO  APITests:237 - Test: Validate response time
+2026-01-31 00:39:10 INFO  APITests:247 - Response time: 308ms
+2026-01-31 00:39:10 INFO  APITests:250 - ✓ Test Passed: Validate response time
+2026-01-31 00:39:10 INFO  APITests:255 - Test: Invalid endpoint should return 404
+2026-01-31 00:39:10 INFO  APITests:264 - Status Code for invalid endpoint: 404
+2026-01-31 00:39:10 INFO  APITests:267 - ✓ Test Passed: Invalid endpoint returns 404
+2026-01-31 00:39:10 INFO  APITests:274 - Test: Validate JSON structure
+2026-01-31 00:39:11 INFO  APITests:290 - ✓ Test Passed: JSON structure is valid
+2026-01-31 00:39:11 INFO  APITests:297 - Test: Get comments for a post
+2026-01-31 00:39:11 INFO  APITests:311 - Comments found for post 1: 5
+2026-01-31 00:39:11 INFO  APITests:314 - ✓ Test Passed: Get comments for a post
+2026-01-31 00:39:33 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:39:33 INFO  APIStepDefinitions:32 - Sending GET request to: /posts
+2026-01-31 00:39:34 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:39:34 INFO  APIStepDefinitions:35 - Response time: 781ms
+2026-01-31 00:39:34 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:39:34 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:39:34 INFO  APIStepDefinitions:84 - Verifying response contains list of posts
+2026-01-31 00:39:34 INFO  APIStepDefinitions:87 - Posts found: 100
+2026-01-31 00:39:34 INFO  APIStepDefinitions:90 - ✓ Response contains 100 posts
+2026-01-31 00:39:34 INFO  APIStepDefinitions:96 - Response time: 781ms, Max allowed: 3000ms
+2026-01-31 00:39:34 INFO  APIStepDefinitions:100 - ✓ Response time is acceptable
+2026-01-31 00:39:34 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:39:34 INFO  APIStepDefinitions:32 - Sending GET request to: /posts/1
+2026-01-31 00:39:35 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:39:35 INFO  APIStepDefinitions:35 - Response time: 277ms
+2026-01-31 00:39:35 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:39:35 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:39:35 INFO  APIStepDefinitions:115 - Verifying field: id = 1
+2026-01-31 00:39:35 INFO  APIStepDefinitions:121 - ✓ Field verified: id = 1
+2026-01-31 00:39:35 INFO  APIStepDefinitions:105 - Verifying field exists: userId
+2026-01-31 00:39:35 INFO  APIStepDefinitions:110 - ✓ Field 'userId' exists with value: 1
+2026-01-31 00:39:35 INFO  APIStepDefinitions:105 - Verifying field exists: title
+2026-01-31 00:39:35 INFO  APIStepDefinitions:110 - ✓ Field 'title' exists with value: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:39:35 INFO  APIStepDefinitions:105 - Verifying field exists: body
+2026-01-31 00:39:35 INFO  APIStepDefinitions:110 - ✓ Field 'body' exists with value: quia et suscipit
+suscipit recusandae consequuntur expedita et cum
+reprehenderit molestiae ut ut quas totam
+nostrum rerum est autem sunt rem eveniet architecto
+2026-01-31 00:39:35 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:39:35 INFO  APIStepDefinitions:137 - Creating post data with title: Test Post
+2026-01-31 00:39:35 INFO  APIStepDefinitions:144 - Request body created: {"title":"Test Post","body":"Test Body","userId":1}
+2026-01-31 00:39:35 INFO  APIStepDefinitions:40 - Sending POST request to: /posts
+2026-01-31 00:39:35 INFO  APIStepDefinitions:48 - Response received. Status code: 201
+2026-01-31 00:39:35 INFO  APIStepDefinitions:49 - Response: {
+  "title": "Test Post",
+  "body": "Test Body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:39:35 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 201, Actual: 201
+2026-01-31 00:39:35 INFO  APIStepDefinitions:79 - ✓ Status code verified: 201
+2026-01-31 00:39:35 INFO  APIStepDefinitions:126 - Verifying field: title = Test Post
+2026-01-31 00:39:36 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Test Post
+2026-01-31 00:39:36 INFO  APIStepDefinitions:105 - Verifying field exists: id
+2026-01-31 00:39:36 INFO  APIStepDefinitions:110 - ✓ Field 'id' exists with value: 101
+2026-01-31 00:39:36 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:39:36 INFO  APIStepDefinitions:149 - Creating updated post data with title: Updated Title
+2026-01-31 00:39:36 INFO  APIStepDefinitions:157 - Request body created: {"id":1,"title":"Updated Title","body":"Updated body content","userId":1}
+2026-01-31 00:39:36 INFO  APIStepDefinitions:54 - Sending PUT request to: /posts/1
+2026-01-31 00:39:36 INFO  APIStepDefinitions:62 - Response received. Status code: 200
+2026-01-31 00:39:36 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:39:36 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:39:36 INFO  APIStepDefinitions:126 - Verifying field: title = Updated Title
+2026-01-31 00:39:36 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Updated Title
+2026-01-31 00:39:36 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:39:36 INFO  APIStepDefinitions:67 - Sending DELETE request to: /posts/1
+2026-01-31 00:39:36 INFO  APIStepDefinitions:69 - Response received. Status code: 200
+2026-01-31 00:39:36 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:39:36 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:39:36 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:39:40 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:39:40 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:39:40 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:39:40 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:39:40 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:39:40 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:39:41 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:39:43 INFO  LoginStepDefinitions:84 - Step: Verifying redirect to success page
+2026-01-31 00:39:43 INFO  LoginStepDefinitions:87 - Current URL: https://practicetestautomation.com/logged-in-successfully/
+2026-01-31 00:39:43 INFO  LoginStepDefinitions:91 - ✓ User successfully redirected to success page
+2026-01-31 00:39:43 INFO  LoginStepDefinitions:98 - Step: Verifying success message
+2026-01-31 00:39:43 ERROR LoginStepDefinitions:109 - Success message not found
+2026-01-31 00:39:43 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:39:46 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:39:46 INFO  LoginStepDefinitions:43 - Step: Entering username: invaliduser
+2026-01-31 00:39:46 INFO  LoginStepDefinitions:50 - Username entered: invaliduser
+2026-01-31 00:39:46 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:39:46 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:39:46 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:39:46 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:39:48 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:39:49 INFO  LoginStepDefinitions:124 - Error message: Your username is invalid!
+2026-01-31 00:39:49 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:39:49 INFO  LoginStepDefinitions:138 - Step: Verifying user remains on login page
+2026-01-31 00:39:49 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:39:52 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:39:52 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:39:52 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:39:52 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:39:52 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:39:52 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:39:52 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:39:54 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:39:54 INFO  LoginStepDefinitions:124 - Error message: Your password is invalid!
+2026-01-31 00:39:54 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:39:54 INFO  LoginStepDefinitions:138 - Step: Verifying user remains on login page
+2026-01-31 00:39:54 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:39:57 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:39:57 INFO  LoginStepDefinitions:43 - Step: Entering username: 
+2026-01-31 00:39:57 INFO  LoginStepDefinitions:52 - Username left empty
+2026-01-31 00:39:57 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:39:57 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:39:57 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:39:57 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:39:59 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:39:59 INFO  LoginStepDefinitions:124 - Error message: Your username is invalid!
+2026-01-31 00:39:59 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:40:00 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:40:02 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:40:02 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:40:02 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:40:02 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:40:02 INFO  LoginStepDefinitions:67 - Password left empty
+2026-01-31 00:40:02 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:40:02 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:40:04 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:40:04 INFO  LoginStepDefinitions:124 - Error message: Your password is invalid!
+2026-01-31 00:40:04 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:40:20 INFO  APITests:24 - Base URI set to: https://jsonplaceholder.typicode.com
+2026-01-31 00:40:20 INFO  APITests:25 - ========== API Testing Started ==========
+2026-01-31 00:40:20 INFO  APITests:32 - Test: Get all posts
+2026-01-31 00:40:22 INFO  APITests:44 - Status Code: 200
+2026-01-31 00:40:22 INFO  APITests:45 - Response Time: 785ms
+2026-01-31 00:40:22 INFO  APITests:46 - Total Posts: 100
+2026-01-31 00:40:22 INFO  APITests:49 - ✓ Test Passed: Get all posts
+2026-01-31 00:40:22 INFO  APITests:54 - Test: Get post by ID
+2026-01-31 00:40:23 INFO  APITests:70 - Post ID: 1
+2026-01-31 00:40:23 INFO  APITests:71 - User ID: 1
+2026-01-31 00:40:23 INFO  APITests:72 - Title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:40:23 INFO  APITests:75 - ✓ Test Passed: Get post by ID
+2026-01-31 00:40:23 INFO  APITests:80 - Test: Get posts by user ID
+2026-01-31 00:40:23 INFO  APITests:94 - Posts found for user 1: 10
+2026-01-31 00:40:23 INFO  APITests:97 - ✓ Test Passed: Get posts by user ID
+2026-01-31 00:40:23 INFO  APITests:104 - Test: Create new post
+2026-01-31 00:40:23 INFO  APITests:125 - New post created with ID: 101
+2026-01-31 00:40:23 INFO  APITests:126 - Response: {
+  "title": "Test Post Title",
+  "body": "This is a test post body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:40:23 INFO  APITests:129 - ✓ Test Passed: Create new post
+2026-01-31 00:40:23 INFO  APITests:136 - Test: Update existing post
+2026-01-31 00:40:24 INFO  APITests:158 - Post updated: Updated Post Title
+2026-01-31 00:40:24 INFO  APITests:161 - ✓ Test Passed: Update existing post
+2026-01-31 00:40:24 INFO  APITests:168 - Test: Partially update post
+2026-01-31 00:40:24 INFO  APITests:186 - Post patched: Patched Title Only
+2026-01-31 00:40:24 INFO  APITests:189 - ✓ Test Passed: Partially update post
+2026-01-31 00:40:24 INFO  APITests:196 - Test: Delete post
+2026-01-31 00:40:24 INFO  APITests:208 - Post deleted with ID: 1
+2026-01-31 00:40:24 INFO  APITests:209 - Response: {}
+2026-01-31 00:40:24 INFO  APITests:212 - ✓ Test Passed: Delete post
+2026-01-31 00:40:24 INFO  APITests:219 - Test: Validate response headers
+2026-01-31 00:40:25 INFO  APITests:229 - Content-Type: application/json; charset=utf-8
+2026-01-31 00:40:25 INFO  APITests:232 - ✓ Test Passed: Validate response headers
+2026-01-31 00:40:25 INFO  APITests:237 - Test: Validate response time
+2026-01-31 00:40:25 INFO  APITests:247 - Response time: 289ms
+2026-01-31 00:40:25 INFO  APITests:250 - ✓ Test Passed: Validate response time
+2026-01-31 00:40:25 INFO  APITests:255 - Test: Invalid endpoint should return 404
+2026-01-31 00:40:25 INFO  APITests:264 - Status Code for invalid endpoint: 404
+2026-01-31 00:40:25 INFO  APITests:267 - ✓ Test Passed: Invalid endpoint returns 404
+2026-01-31 00:40:25 INFO  APITests:274 - Test: Validate JSON structure
+2026-01-31 00:40:26 INFO  APITests:290 - ✓ Test Passed: JSON structure is valid
+2026-01-31 00:40:26 INFO  APITests:297 - Test: Get comments for a post
+2026-01-31 00:40:26 INFO  APITests:311 - Comments found for post 1: 5
+2026-01-31 00:40:26 INFO  APITests:314 - ✓ Test Passed: Get comments for a post
+2026-01-31 00:40:27 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:40:27 INFO  APIStepDefinitions:32 - Sending GET request to: /posts
+2026-01-31 00:40:27 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:40:27 INFO  APIStepDefinitions:35 - Response time: 288ms
+2026-01-31 00:40:27 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:40:27 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:40:27 INFO  APIStepDefinitions:84 - Verifying response contains list of posts
+2026-01-31 00:40:27 INFO  APIStepDefinitions:87 - Posts found: 100
+2026-01-31 00:40:27 INFO  APIStepDefinitions:90 - ✓ Response contains 100 posts
+2026-01-31 00:40:27 INFO  APIStepDefinitions:96 - Response time: 288ms, Max allowed: 3000ms
+2026-01-31 00:40:27 INFO  APIStepDefinitions:100 - ✓ Response time is acceptable
+2026-01-31 00:40:27 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:40:27 INFO  APIStepDefinitions:32 - Sending GET request to: /posts/1
+2026-01-31 00:40:27 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:40:27 INFO  APIStepDefinitions:35 - Response time: 288ms
+2026-01-31 00:40:27 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:40:27 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:40:27 INFO  APIStepDefinitions:115 - Verifying field: id = 1
+2026-01-31 00:40:27 INFO  APIStepDefinitions:121 - ✓ Field verified: id = 1
+2026-01-31 00:40:27 INFO  APIStepDefinitions:105 - Verifying field exists: userId
+2026-01-31 00:40:27 INFO  APIStepDefinitions:110 - ✓ Field 'userId' exists with value: 1
+2026-01-31 00:40:27 INFO  APIStepDefinitions:105 - Verifying field exists: title
+2026-01-31 00:40:27 INFO  APIStepDefinitions:110 - ✓ Field 'title' exists with value: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:40:27 INFO  APIStepDefinitions:105 - Verifying field exists: body
+2026-01-31 00:40:27 INFO  APIStepDefinitions:110 - ✓ Field 'body' exists with value: quia et suscipit
+suscipit recusandae consequuntur expedita et cum
+reprehenderit molestiae ut ut quas totam
+nostrum rerum est autem sunt rem eveniet architecto
+2026-01-31 00:40:27 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:40:27 INFO  APIStepDefinitions:137 - Creating post data with title: Test Post
+2026-01-31 00:40:27 INFO  APIStepDefinitions:144 - Request body created: {"title":"Test Post","body":"Test Body","userId":1}
+2026-01-31 00:40:27 INFO  APIStepDefinitions:40 - Sending POST request to: /posts
+2026-01-31 00:40:28 INFO  APIStepDefinitions:48 - Response received. Status code: 201
+2026-01-31 00:40:28 INFO  APIStepDefinitions:49 - Response: {
+  "title": "Test Post",
+  "body": "Test Body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:40:28 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 201, Actual: 201
+2026-01-31 00:40:28 INFO  APIStepDefinitions:79 - ✓ Status code verified: 201
+2026-01-31 00:40:28 INFO  APIStepDefinitions:126 - Verifying field: title = Test Post
+2026-01-31 00:40:28 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Test Post
+2026-01-31 00:40:28 INFO  APIStepDefinitions:105 - Verifying field exists: id
+2026-01-31 00:40:28 INFO  APIStepDefinitions:110 - ✓ Field 'id' exists with value: 101
+2026-01-31 00:40:28 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:40:28 INFO  APIStepDefinitions:149 - Creating updated post data with title: Updated Title
+2026-01-31 00:40:28 INFO  APIStepDefinitions:157 - Request body created: {"id":1,"title":"Updated Title","body":"Updated body content","userId":1}
+2026-01-31 00:40:28 INFO  APIStepDefinitions:54 - Sending PUT request to: /posts/1
+2026-01-31 00:40:28 INFO  APIStepDefinitions:62 - Response received. Status code: 200
+2026-01-31 00:40:28 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:40:28 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:40:28 INFO  APIStepDefinitions:126 - Verifying field: title = Updated Title
+2026-01-31 00:40:28 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Updated Title
+2026-01-31 00:40:28 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:40:28 INFO  APIStepDefinitions:67 - Sending DELETE request to: /posts/1
+2026-01-31 00:40:28 INFO  APIStepDefinitions:69 - Response received. Status code: 200
+2026-01-31 00:40:28 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:40:28 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:40:28 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:40:32 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:40:32 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:40:32 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:40:32 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:40:32 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:40:32 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:40:33 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:40:35 INFO  LoginStepDefinitions:84 - Step: Verifying redirect to success page
+2026-01-31 00:40:35 INFO  LoginStepDefinitions:87 - Current URL: https://practicetestautomation.com/logged-in-successfully/
+2026-01-31 00:40:35 INFO  LoginStepDefinitions:91 - ✓ User successfully redirected to success page
+2026-01-31 00:40:35 INFO  LoginStepDefinitions:98 - Step: Verifying success message
+2026-01-31 00:40:35 ERROR LoginStepDefinitions:109 - Success message not found
+2026-01-31 00:40:35 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:40:38 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:40:38 INFO  LoginStepDefinitions:43 - Step: Entering username: invaliduser
+2026-01-31 00:40:38 INFO  LoginStepDefinitions:50 - Username entered: invaliduser
+2026-01-31 00:40:38 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:40:38 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:40:38 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:40:38 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:40:40 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:40:40 INFO  LoginStepDefinitions:124 - Error message: Your username is invalid!
+2026-01-31 00:40:40 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:40:40 INFO  LoginStepDefinitions:138 - Step: Verifying user remains on login page
+2026-01-31 00:40:40 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:40:43 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:40:43 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:40:43 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:40:43 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:40:43 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:40:43 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:40:43 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:40:45 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:40:45 INFO  LoginStepDefinitions:124 - Error message: Your password is invalid!
+2026-01-31 00:40:45 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:40:45 INFO  LoginStepDefinitions:138 - Step: Verifying user remains on login page
+2026-01-31 00:40:45 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:40:48 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:40:48 INFO  LoginStepDefinitions:43 - Step: Entering username: 
+2026-01-31 00:40:48 INFO  LoginStepDefinitions:52 - Username left empty
+2026-01-31 00:40:48 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:40:48 INFO  LoginStepDefinitions:65 - Password entered
+2026-01-31 00:40:48 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:40:48 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:40:50 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:40:51 INFO  LoginStepDefinitions:124 - Error message: Your username is invalid!
+2026-01-31 00:40:51 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:40:51 INFO  LoginStepDefinitions:26 - Step: User navigates to login page
+2026-01-31 00:40:53 INFO  LoginStepDefinitions:34 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:40:53 INFO  LoginStepDefinitions:43 - Step: Entering username: student
+2026-01-31 00:40:54 INFO  LoginStepDefinitions:50 - Username entered: student
+2026-01-31 00:40:54 INFO  LoginStepDefinitions:58 - Step: Entering password
+2026-01-31 00:40:54 INFO  LoginStepDefinitions:67 - Password left empty
+2026-01-31 00:40:54 INFO  LoginStepDefinitions:73 - Step: Clicking submit button
+2026-01-31 00:40:54 INFO  LoginStepDefinitions:77 - Submit button clicked
+2026-01-31 00:40:56 INFO  LoginStepDefinitions:116 - Step: Verifying error message
+2026-01-31 00:40:56 INFO  LoginStepDefinitions:124 - Error message: Your password is invalid!
+2026-01-31 00:40:56 INFO  LoginStepDefinitions:125 - ✓ Error message displayed as expected
+2026-01-31 00:50:00 INFO  APITests:24 - Base URI set to: https://jsonplaceholder.typicode.com
+2026-01-31 00:50:00 INFO  APITests:25 - ========== API Testing Started ==========
+2026-01-31 00:50:00 INFO  APITests:32 - Test: Get all posts
+2026-01-31 00:50:01 INFO  APITests:44 - Status Code: 200
+2026-01-31 00:50:01 INFO  APITests:45 - Response Time: 801ms
+2026-01-31 00:50:01 INFO  APITests:46 - Total Posts: 100
+2026-01-31 00:50:01 INFO  APITests:49 - ✓ Test Passed: Get all posts
+2026-01-31 00:50:01 INFO  APITests:54 - Test: Get post by ID
+2026-01-31 00:50:02 INFO  APITests:70 - Post ID: 1
+2026-01-31 00:50:02 INFO  APITests:71 - User ID: 1
+2026-01-31 00:50:02 INFO  APITests:72 - Title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:50:02 INFO  APITests:75 - ✓ Test Passed: Get post by ID
+2026-01-31 00:50:02 INFO  APITests:80 - Test: Get posts by user ID
+2026-01-31 00:50:02 INFO  APITests:94 - Posts found for user 1: 10
+2026-01-31 00:50:02 INFO  APITests:97 - ✓ Test Passed: Get posts by user ID
+2026-01-31 00:50:02 INFO  APITests:104 - Test: Create new post
+2026-01-31 00:50:03 INFO  APITests:125 - New post created with ID: 101
+2026-01-31 00:50:03 INFO  APITests:126 - Response: {
+  "title": "Test Post Title",
+  "body": "This is a test post body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:50:03 INFO  APITests:129 - ✓ Test Passed: Create new post
+2026-01-31 00:50:03 INFO  APITests:136 - Test: Update existing post
+2026-01-31 00:50:03 INFO  APITests:158 - Post updated: Updated Post Title
+2026-01-31 00:50:03 INFO  APITests:161 - ✓ Test Passed: Update existing post
+2026-01-31 00:50:03 INFO  APITests:168 - Test: Partially update post
+2026-01-31 00:50:04 INFO  APITests:186 - Post patched: Patched Title Only
+2026-01-31 00:50:04 INFO  APITests:189 - ✓ Test Passed: Partially update post
+2026-01-31 00:50:04 INFO  APITests:196 - Test: Delete post
+2026-01-31 00:50:04 INFO  APITests:208 - Post deleted with ID: 1
+2026-01-31 00:50:04 INFO  APITests:209 - Response: {}
+2026-01-31 00:50:04 INFO  APITests:212 - ✓ Test Passed: Delete post
+2026-01-31 00:50:04 INFO  APITests:219 - Test: Validate response headers
+2026-01-31 00:50:05 INFO  APITests:229 - Content-Type: application/json; charset=utf-8
+2026-01-31 00:50:05 INFO  APITests:232 - ✓ Test Passed: Validate response headers
+2026-01-31 00:50:05 INFO  APITests:237 - Test: Validate response time
+2026-01-31 00:50:05 INFO  APITests:247 - Response time: 319ms
+2026-01-31 00:50:05 INFO  APITests:250 - ✓ Test Passed: Validate response time
+2026-01-31 00:50:05 INFO  APITests:255 - Test: Invalid endpoint should return 404
+2026-01-31 00:50:05 INFO  APITests:264 - Status Code for invalid endpoint: 404
+2026-01-31 00:50:05 INFO  APITests:267 - ✓ Test Passed: Invalid endpoint returns 404
+2026-01-31 00:50:05 INFO  APITests:274 - Test: Validate JSON structure
+2026-01-31 00:50:06 INFO  APITests:290 - ✓ Test Passed: JSON structure is valid
+2026-01-31 00:50:06 INFO  APITests:297 - Test: Get comments for a post
+2026-01-31 00:50:06 INFO  APITests:311 - Comments found for post 1: 5
+2026-01-31 00:50:06 INFO  APITests:314 - ✓ Test Passed: Get comments for a post
+2026-01-31 00:50:07 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:50:07 INFO  APIStepDefinitions:32 - Sending GET request to: /posts
+2026-01-31 00:50:07 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:50:07 INFO  APIStepDefinitions:35 - Response time: 285ms
+2026-01-31 00:50:07 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:50:07 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:50:07 INFO  APIStepDefinitions:84 - Verifying response contains list of posts
+2026-01-31 00:50:07 INFO  APIStepDefinitions:87 - Posts found: 100
+2026-01-31 00:50:07 INFO  APIStepDefinitions:90 - ✓ Response contains 100 posts
+2026-01-31 00:50:07 INFO  APIStepDefinitions:96 - Response time: 285ms, Max allowed: 3000ms
+2026-01-31 00:50:07 INFO  APIStepDefinitions:100 - ✓ Response time is acceptable
+2026-01-31 00:50:07 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:50:07 INFO  APIStepDefinitions:32 - Sending GET request to: /posts/1
+2026-01-31 00:50:07 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:50:07 INFO  APIStepDefinitions:35 - Response time: 280ms
+2026-01-31 00:50:07 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:50:07 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:50:07 INFO  APIStepDefinitions:115 - Verifying field: id = 1
+2026-01-31 00:50:07 INFO  APIStepDefinitions:121 - ✓ Field verified: id = 1
+2026-01-31 00:50:07 INFO  APIStepDefinitions:105 - Verifying field exists: userId
+2026-01-31 00:50:07 INFO  APIStepDefinitions:110 - ✓ Field 'userId' exists with value: 1
+2026-01-31 00:50:07 INFO  APIStepDefinitions:105 - Verifying field exists: title
+2026-01-31 00:50:07 INFO  APIStepDefinitions:110 - ✓ Field 'title' exists with value: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:50:07 INFO  APIStepDefinitions:105 - Verifying field exists: body
+2026-01-31 00:50:07 INFO  APIStepDefinitions:110 - ✓ Field 'body' exists with value: quia et suscipit
+suscipit recusandae consequuntur expedita et cum
+reprehenderit molestiae ut ut quas totam
+nostrum rerum est autem sunt rem eveniet architecto
+2026-01-31 00:50:07 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:50:07 INFO  APIStepDefinitions:137 - Creating post data with title: Test Post
+2026-01-31 00:50:07 INFO  APIStepDefinitions:144 - Request body created: {"title":"Test Post","body":"Test Body","userId":1}
+2026-01-31 00:50:07 INFO  APIStepDefinitions:40 - Sending POST request to: /posts
+2026-01-31 00:50:08 INFO  APIStepDefinitions:48 - Response received. Status code: 201
+2026-01-31 00:50:08 INFO  APIStepDefinitions:49 - Response: {
+  "title": "Test Post",
+  "body": "Test Body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:50:08 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 201, Actual: 201
+2026-01-31 00:50:08 INFO  APIStepDefinitions:79 - ✓ Status code verified: 201
+2026-01-31 00:50:08 INFO  APIStepDefinitions:126 - Verifying field: title = Test Post
+2026-01-31 00:50:08 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Test Post
+2026-01-31 00:50:08 INFO  APIStepDefinitions:105 - Verifying field exists: id
+2026-01-31 00:50:08 INFO  APIStepDefinitions:110 - ✓ Field 'id' exists with value: 101
+2026-01-31 00:50:08 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:50:08 INFO  APIStepDefinitions:149 - Creating updated post data with title: Updated Title
+2026-01-31 00:50:08 INFO  APIStepDefinitions:157 - Request body created: {"id":1,"title":"Updated Title","body":"Updated body content","userId":1}
+2026-01-31 00:50:08 INFO  APIStepDefinitions:54 - Sending PUT request to: /posts/1
+2026-01-31 00:50:08 INFO  APIStepDefinitions:62 - Response received. Status code: 200
+2026-01-31 00:50:08 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:50:08 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:50:08 INFO  APIStepDefinitions:126 - Verifying field: title = Updated Title
+2026-01-31 00:50:08 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Updated Title
+2026-01-31 00:50:08 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:50:08 INFO  APIStepDefinitions:67 - Sending DELETE request to: /posts/1
+2026-01-31 00:50:08 INFO  APIStepDefinitions:69 - Response received. Status code: 200
+2026-01-31 00:50:08 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:50:08 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:50:08 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:50:12 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:50:12 INFO  LoginStepDefinitions:42 - Step: Entering username: student
+2026-01-31 00:50:12 INFO  LoginStepDefinitions:49 - Username entered: student
+2026-01-31 00:50:12 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:50:12 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:50:12 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:50:13 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:50:15 INFO  LoginStepDefinitions:83 - Step: Verifying redirect to success page
+2026-01-31 00:50:15 INFO  LoginStepDefinitions:86 - Current URL: https://practicetestautomation.com/logged-in-successfully/
+2026-01-31 00:50:15 INFO  LoginStepDefinitions:90 - ✓ User successfully redirected to success page
+2026-01-31 00:50:15 INFO  LoginStepDefinitions:95 - Browser closed
+2026-01-31 00:50:15 INFO  LoginStepDefinitions:101 - Step: Verifying success message
+2026-01-31 00:50:15 WARN  LoginStepDefinitions:113 - Could not verify success message text, but login was successful
+2026-01-31 00:50:15 INFO  LoginStepDefinitions:120 - Browser closed
+2026-01-31 00:50:15 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:50:18 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:50:18 INFO  LoginStepDefinitions:42 - Step: Entering username: invaliduser
+2026-01-31 00:50:18 INFO  LoginStepDefinitions:49 - Username entered: invaliduser
+2026-01-31 00:50:18 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:50:18 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:50:18 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:50:18 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:134 - Error message: Your username is invalid!
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:152 - Step: Verifying user remains on login page
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:156 - Current URL: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:160 - ✓ User remained on login page
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:165 - Browser closed
+2026-01-31 00:50:20 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:50:23 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:50:23 INFO  LoginStepDefinitions:42 - Step: Entering username: student
+2026-01-31 00:50:23 INFO  LoginStepDefinitions:49 - Username entered: student
+2026-01-31 00:50:23 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:50:23 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:50:23 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:50:23 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:134 - Error message: Your password is invalid!
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:152 - Step: Verifying user remains on login page
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:156 - Current URL: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:160 - ✓ User remained on login page
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:165 - Browser closed
+2026-01-31 00:50:25 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:50:28 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:50:28 INFO  LoginStepDefinitions:42 - Step: Entering username: 
+2026-01-31 00:50:28 INFO  LoginStepDefinitions:51 - Username left empty
+2026-01-31 00:50:28 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:50:28 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:50:28 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:50:28 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:50:30 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:50:30 INFO  LoginStepDefinitions:134 - Error message: Your username is invalid!
+2026-01-31 00:50:30 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected
+2026-01-31 00:50:30 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:50:33 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:50:33 INFO  LoginStepDefinitions:42 - Step: Entering username: student
+2026-01-31 00:50:33 INFO  LoginStepDefinitions:49 - Username entered: student
+2026-01-31 00:50:33 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:50:33 INFO  LoginStepDefinitions:66 - Password left empty
+2026-01-31 00:50:33 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:50:33 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:50:35 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:50:36 INFO  LoginStepDefinitions:134 - Error message: Your password is invalid!
+2026-01-31 00:50:36 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected
+2026-01-31 00:55:14 INFO  APITests:24 - Base URI set to: https://jsonplaceholder.typicode.com
+2026-01-31 00:55:14 INFO  APITests:25 - ========== API Testing Started ==========
+2026-01-31 00:55:14 INFO  APITests:32 - Test: Get all posts
+2026-01-31 00:55:17 INFO  APITests:44 - Status Code: 200
+2026-01-31 00:55:17 INFO  APITests:45 - Response Time: 911ms
+2026-01-31 00:55:17 INFO  APITests:46 - Total Posts: 100
+2026-01-31 00:55:17 INFO  APITests:49 - ✓ Test Passed: Get all posts
+2026-01-31 00:55:17 INFO  APITests:54 - Test: Get post by ID
+2026-01-31 00:55:18 INFO  APITests:70 - Post ID: 1
+2026-01-31 00:55:18 INFO  APITests:71 - User ID: 1
+2026-01-31 00:55:18 INFO  APITests:72 - Title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:55:18 INFO  APITests:75 - ✓ Test Passed: Get post by ID
+2026-01-31 00:55:18 INFO  APITests:80 - Test: Get posts by user ID
+2026-01-31 00:55:18 INFO  APITests:94 - Posts found for user 1: 10
+2026-01-31 00:55:18 INFO  APITests:97 - ✓ Test Passed: Get posts by user ID
+2026-01-31 00:55:18 INFO  APITests:104 - Test: Create new post
+2026-01-31 00:55:19 INFO  APITests:125 - New post created with ID: 101
+2026-01-31 00:55:19 INFO  APITests:126 - Response: {
+  "title": "Test Post Title",
+  "body": "This is a test post body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:55:19 INFO  APITests:129 - ✓ Test Passed: Create new post
+2026-01-31 00:55:19 INFO  APITests:136 - Test: Update existing post
+2026-01-31 00:55:19 INFO  APITests:158 - Post updated: Updated Post Title
+2026-01-31 00:55:19 INFO  APITests:161 - ✓ Test Passed: Update existing post
+2026-01-31 00:55:19 INFO  APITests:168 - Test: Partially update post
+2026-01-31 00:55:20 INFO  APITests:186 - Post patched: Patched Title Only
+2026-01-31 00:55:20 INFO  APITests:189 - ✓ Test Passed: Partially update post
+2026-01-31 00:55:20 INFO  APITests:196 - Test: Delete post
+2026-01-31 00:55:20 INFO  APITests:208 - Post deleted with ID: 1
+2026-01-31 00:55:20 INFO  APITests:209 - Response: {}
+2026-01-31 00:55:20 INFO  APITests:212 - ✓ Test Passed: Delete post
+2026-01-31 00:55:20 INFO  APITests:219 - Test: Validate response headers
+2026-01-31 00:55:20 INFO  APITests:229 - Content-Type: application/json; charset=utf-8
+2026-01-31 00:55:20 INFO  APITests:232 - ✓ Test Passed: Validate response headers
+2026-01-31 00:55:20 INFO  APITests:237 - Test: Validate response time
+2026-01-31 00:55:21 INFO  APITests:247 - Response time: 238ms
+2026-01-31 00:55:21 INFO  APITests:250 - ✓ Test Passed: Validate response time
+2026-01-31 00:55:21 INFO  APITests:255 - Test: Invalid endpoint should return 404
+2026-01-31 00:55:21 INFO  APITests:264 - Status Code for invalid endpoint: 404
+2026-01-31 00:55:21 INFO  APITests:267 - ✓ Test Passed: Invalid endpoint returns 404
+2026-01-31 00:55:21 INFO  APITests:274 - Test: Validate JSON structure
+2026-01-31 00:55:22 INFO  APITests:290 - ✓ Test Passed: JSON structure is valid
+2026-01-31 00:55:22 INFO  APITests:297 - Test: Get comments for a post
+2026-01-31 00:55:22 INFO  APITests:311 - Comments found for post 1: 5
+2026-01-31 00:55:22 INFO  APITests:314 - ✓ Test Passed: Get comments for a post
+2026-01-31 00:55:23 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:55:23 INFO  APIStepDefinitions:32 - Sending GET request to: /posts
+2026-01-31 00:55:23 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:55:23 INFO  APIStepDefinitions:35 - Response time: 239ms
+2026-01-31 00:55:23 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:55:23 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:55:23 INFO  APIStepDefinitions:84 - Verifying response contains list of posts
+2026-01-31 00:55:23 INFO  APIStepDefinitions:87 - Posts found: 100
+2026-01-31 00:55:23 INFO  APIStepDefinitions:90 - ✓ Response contains 100 posts
+2026-01-31 00:55:23 INFO  APIStepDefinitions:96 - Response time: 239ms, Max allowed: 3000ms
+2026-01-31 00:55:23 INFO  APIStepDefinitions:100 - ✓ Response time is acceptable
+2026-01-31 00:55:23 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:55:23 INFO  APIStepDefinitions:32 - Sending GET request to: /posts/1
+2026-01-31 00:55:24 INFO  APIStepDefinitions:34 - Response received. Status code: 200
+2026-01-31 00:55:24 INFO  APIStepDefinitions:35 - Response time: 242ms
+2026-01-31 00:55:24 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:55:24 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:55:24 INFO  APIStepDefinitions:115 - Verifying field: id = 1
+2026-01-31 00:55:24 INFO  APIStepDefinitions:121 - ✓ Field verified: id = 1
+2026-01-31 00:55:24 INFO  APIStepDefinitions:105 - Verifying field exists: userId
+2026-01-31 00:55:24 INFO  APIStepDefinitions:110 - ✓ Field 'userId' exists with value: 1
+2026-01-31 00:55:24 INFO  APIStepDefinitions:105 - Verifying field exists: title
+2026-01-31 00:55:24 INFO  APIStepDefinitions:110 - ✓ Field 'title' exists with value: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+2026-01-31 00:55:24 INFO  APIStepDefinitions:105 - Verifying field exists: body
+2026-01-31 00:55:24 INFO  APIStepDefinitions:110 - ✓ Field 'body' exists with value: quia et suscipit
+suscipit recusandae consequuntur expedita et cum
+reprehenderit molestiae ut ut quas totam
+nostrum rerum est autem sunt rem eveniet architecto
+2026-01-31 00:55:24 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:55:24 INFO  APIStepDefinitions:137 - Creating post data with title: Test Post
+2026-01-31 00:55:24 INFO  APIStepDefinitions:144 - Request body created: {"title":"Test Post","body":"Test Body","userId":1}
+2026-01-31 00:55:24 INFO  APIStepDefinitions:40 - Sending POST request to: /posts
+2026-01-31 00:55:24 INFO  APIStepDefinitions:48 - Response received. Status code: 201
+2026-01-31 00:55:24 INFO  APIStepDefinitions:49 - Response: {
+  "title": "Test Post",
+  "body": "Test Body",
+  "userId": 1,
+  "id": 101
+}
+2026-01-31 00:55:24 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 201, Actual: 201
+2026-01-31 00:55:24 INFO  APIStepDefinitions:79 - ✓ Status code verified: 201
+2026-01-31 00:55:24 INFO  APIStepDefinitions:126 - Verifying field: title = Test Post
+2026-01-31 00:55:24 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Test Post
+2026-01-31 00:55:24 INFO  APIStepDefinitions:105 - Verifying field exists: id
+2026-01-31 00:55:24 INFO  APIStepDefinitions:110 - ✓ Field 'id' exists with value: 101
+2026-01-31 00:55:24 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:55:24 INFO  APIStepDefinitions:149 - Creating updated post data with title: Updated Title
+2026-01-31 00:55:24 INFO  APIStepDefinitions:157 - Request body created: {"id":1,"title":"Updated Title","body":"Updated body content","userId":1}
+2026-01-31 00:55:24 INFO  APIStepDefinitions:54 - Sending PUT request to: /posts/1
+2026-01-31 00:55:24 INFO  APIStepDefinitions:62 - Response received. Status code: 200
+2026-01-31 00:55:24 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:55:24 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:55:24 INFO  APIStepDefinitions:126 - Verifying field: title = Updated Title
+2026-01-31 00:55:24 INFO  APIStepDefinitions:132 - ✓ Field verified: title = Updated Title
+2026-01-31 00:55:24 INFO  APIStepDefinitions:24 - Setting base URI to: https://jsonplaceholder.typicode.com
+2026-01-31 00:55:24 INFO  APIStepDefinitions:67 - Sending DELETE request to: /posts/1
+2026-01-31 00:55:25 INFO  APIStepDefinitions:69 - Response received. Status code: 200
+2026-01-31 00:55:25 INFO  APIStepDefinitions:74 - Verifying status code. Expected: 200, Actual: 200
+2026-01-31 00:55:25 INFO  APIStepDefinitions:79 - ✓ Status code verified: 200
+2026-01-31 00:55:25 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:55:29 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:55:29 INFO  LoginStepDefinitions:42 - Step: Entering username: student
+2026-01-31 00:55:29 INFO  LoginStepDefinitions:49 - Username entered: student
+2026-01-31 00:55:29 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:55:29 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:55:29 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:55:30 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:55:32 INFO  LoginStepDefinitions:83 - Step: Verifying redirect to success page
+2026-01-31 00:55:33 INFO  LoginStepDefinitions:86 - Current URL: https://practicetestautomation.com/logged-in-successfully/
+2026-01-31 00:55:33 INFO  LoginStepDefinitions:90 - ✓ User successfully redirected to success page
+2026-01-31 00:55:34 INFO  LoginStepDefinitions:95 - Browser closed
+2026-01-31 00:55:34 INFO  LoginStepDefinitions:101 - Step: Verifying success message
+2026-01-31 00:55:34 WARN  LoginStepDefinitions:113 - Could not verify success message text, but login was successful
+2026-01-31 00:55:34 INFO  LoginStepDefinitions:120 - Browser closed
+2026-01-31 00:55:34 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:55:37 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:55:38 INFO  LoginStepDefinitions:42 - Step: Entering username: invaliduser
+2026-01-31 00:55:39 INFO  LoginStepDefinitions:49 - Username entered: invaliduser
+2026-01-31 00:55:39 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:55:40 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:55:40 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:55:40 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:134 - Error message: Your username is invalid!
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:152 - Step: Verifying user remains on login page
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:156 - Current URL: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:160 - ✓ User remained on login page
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:165 - Browser closed
+2026-01-31 00:55:42 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:55:45 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:55:45 INFO  LoginStepDefinitions:42 - Step: Entering username: student
+2026-01-31 00:55:45 INFO  LoginStepDefinitions:49 - Username entered: student
+2026-01-31 00:55:45 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:55:45 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:55:45 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:55:45 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:55:47 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:55:47 INFO  LoginStepDefinitions:134 - Error message: Your password is invalid!
+2026-01-31 00:55:47 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected
+2026-01-31 00:55:47 INFO  LoginStepDefinitions:152 - Step: Verifying user remains on login page
+2026-01-31 00:55:47 INFO  LoginStepDefinitions:156 - Current URL: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:55:47 INFO  LoginStepDefinitions:160 - ✓ User remained on login page
+2026-01-31 00:55:48 INFO  LoginStepDefinitions:165 - Browser closed
+2026-01-31 00:55:48 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:55:50 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:55:50 INFO  LoginStepDefinitions:42 - Step: Entering username: 
+2026-01-31 00:55:50 INFO  LoginStepDefinitions:51 - Username left empty
+2026-01-31 00:55:50 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:55:51 INFO  LoginStepDefinitions:64 - Password entered
+2026-01-31 00:55:51 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:55:51 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:55:53 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:55:53 INFO  LoginStepDefinitions:134 - Error message: Your username is invalid!
+2026-01-31 00:55:53 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected
+2026-01-31 00:55:53 INFO  LoginStepDefinitions:25 - Step: User navigates to login page
+2026-01-31 00:55:56 INFO  LoginStepDefinitions:33 - Navigated to: https://practicetestautomation.com/practice-test-login/
+2026-01-31 00:55:56 INFO  LoginStepDefinitions:42 - Step: Entering username: student
+2026-01-31 00:55:56 INFO  LoginStepDefinitions:49 - Username entered: student
+2026-01-31 00:55:56 INFO  LoginStepDefinitions:57 - Step: Entering password
+2026-01-31 00:55:56 INFO  LoginStepDefinitions:66 - Password left empty
+2026-01-31 00:55:56 INFO  LoginStepDefinitions:72 - Step: Clicking submit button
+2026-01-31 00:55:56 INFO  LoginStepDefinitions:76 - Submit button clicked
+2026-01-31 00:55:58 INFO  LoginStepDefinitions:126 - Step: Verifying error message
+2026-01-31 00:55:58 INFO  LoginStepDefinitions:134 - Error message: Your password is invalid!
+2026-01-31 00:55:58 INFO  LoginStepDefinitions:135 - ✓ Error message displayed as expected

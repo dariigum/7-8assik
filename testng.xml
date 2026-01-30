@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Assignment 7-8 - API/BDD Test Suite" parallel="false" verbose="1">
+
+    <!-- API Testing with REST Assured -->
+    <test name="API Tests - REST Assured" preserve-order="true">
+        <classes>
+            <class name="com.automation.api.APITests"/>
+        </classes>
+    </test>
+
+    <!-- BDD Testing with Cucumber -->
+    <test name="BDD Tests - Cucumber" preserve-order="true">
+        <classes>
+            <class name="com.automation.runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
